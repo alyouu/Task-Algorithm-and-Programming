@@ -28,12 +28,6 @@ Repositori ini berisi implementasi struktur data dan algoritma dasar menggunakan
 | P13 | `P13_SequentialSearch.java` | Sequential Search | Pencarian linear standar dari indeks `0` hingga elemen ditemukan, serta menghitung jumlah perbandingan (`banding`) dan penugasan (`tugas`). |
 | P13 | `P13_Transposition.java` | Transposition Search | Pencarian linear (*self-organizing list*) yang menukar elemen yang ditemukan dengan elemen tepat di depannya (`i - 1`), serta menghitung `banding` dan `tugas`. |
 
-> **Catatan Penting Sebelum Kompilasi:**
-> - **Nama file dengan karakter ` {`:** Dua file (`P12_TreeTraversal {.java` dan `P12_TreeTraversalStack {.java`) masih memiliki karakter ekstra ` {` sebelum `.java`. Ubah namanya agar sama dengan nama `public class` sebelum menjalankan `javac`.
-> - **Duplikasi kelas `P12_TreeTraversalStack`:** `P12_TreeTraversalStack.java` dan `P12_TreeTraversalStack {.java` sama-sama mendeklarasikan `public class P12_TreeTraversalStack`. Simpan hanya salah satunya (disarankan versi yang lebih lengkap dengan `postOrder`).
-> - **Syntax error kecil di `P01_LinkedList.java`:** Hapus karakter backtick liar `` ` `` di akhir baris `cur = cur.next;` pada method `tampil()`.
-> - **File hasil kompilasi (`.class`):** File seperti `P09_BubbleSort.class`, `P12_TreeTraversalStack.class`, dan `P12_TreeTraversalStack$Node.class` merupakan bytecode hasil `javac`. Sebaiknya jangan di-commit ke Git dan tambahkan `*.class` ke dalam `.gitignore`.
-
 ## Struktur File
 
 ```text
