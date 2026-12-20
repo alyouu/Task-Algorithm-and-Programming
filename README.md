@@ -45,15 +45,15 @@ Repositori ini berisi implementasi struktur data dan algoritma dasar menggunakan
 ├── P10_ShellSort.java
 ├── P11_Tree.java
 ├── P12_BinaryTreeSort.java
-├── P12_TreeTraversal {.java         # Ubah nama menjadi P12_TreeTraversal.java
-├── P12_TreeTraversalStack.java      # Duplikat kelas (tanpa postOrder)
+├── P12_TreeTraversal {.java         
+├── P12_TreeTraversalStack.java      
 ├── P12_TreeTraversalStack {.java    # Versi lengkap (dengan postOrder)
 ├── P13_BinarySearch.java
 ├── P13_IndexSequential.java
 ├── P13_MoveToFront.java
 ├── P13_SequentialSearch.java
 ├── P13_Transposition.java
-├── .gitignore                       # Tambahkan *.class agar bytecode tidak ikut ter-commit
+├── *.class.gitignore                      
 └── README.md
 ```
 
