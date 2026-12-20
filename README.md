@@ -34,7 +34,7 @@ Repositori ini berisi implementasi struktur data dan algoritma dasar menggunakan
 > - **Syntax error kecil di `P01_LinkedList.java`:** Hapus karakter backtick liar `` ` `` di akhir baris `cur = cur.next;` pada method `tampil()`.
 > - **File hasil kompilasi (`.class`):** File seperti `P09_BubbleSort.class`, `P12_TreeTraversalStack.class`, dan `P12_TreeTraversalStack$Node.class` merupakan bytecode hasil `javac`. Sebaiknya jangan di-commit ke Git dan tambahkan `*.class` ke dalam `.gitignore`.
 
-## Struktur Direktori
+## Struktur File
 
 ```text
 .
@@ -63,10 +63,10 @@ Repositori ini berisi implementasi struktur data dan algoritma dasar menggunakan
 └── README.md
 ```
 
-## Prasyarat
+## Syarat Sebelum dijalankan
 
 - **Java Development Kit (JDK)** (disarankan JDK 8 atau lebih baru).
-- Terminal / Command Prompt untuk kompilasi dan eksekusi.
+- Terminal / Command Prompt untuk eksekusi.
 
 ## Cara Menjalankan
 
@@ -76,20 +76,7 @@ Repositori ini berisi implementasi struktur data dan algoritma dasar menggunakan
    git clone https://github.com/alyouu/<nama-repositori>.git
    cd <nama-repositori>
    ```
-
-2. **Rapikan nama file yang masih memiliki karakter ekstra (jika belum diperbaiki di repo)**
-
-   ```bash
-   mv "P12_TreeTraversal {.java" P12_TreeTraversal.java
-   ```
-
-   Untuk `P12_TreeTraversalStack`, pilih salah satu (misalnya simpan versi lengkap dengan `postOrder` dan timpa yang lama):
-
-   ```bash
-   mv "P12_TreeTraversalStack {.java" P12_TreeTraversalStack.java
-   ```
-
-3. **Kompilasi dan jalankan file tertentu**
+2. **Kompilasi dan jalankan file tertentu**
 
    ```bash
    javac P10_QuickSort.java
@@ -236,7 +223,7 @@ Mencari nilai `37` pada array `{25, 57, 48, 37, 12}`:
 Index: 2 | Banding: 4 | Tugas: 2
 ```
 
-## Informasi
+## Data diri
 - **Nama :** Alya Zulfadila (`@alyouu`)
 - **Program Studi:** Teknik Informatika, Universitas Mataram
 - **Mata Kuliah:**Algoritma dan Pemrograman**
