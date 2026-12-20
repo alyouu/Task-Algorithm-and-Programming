@@ -1,4 +1,4 @@
-# Implementasi Struktur Data & Algoritma Menggunakan Java
+# Implementasi Algoritma & Struktur Data Menggunakan Java
 
 Repositori ini berisi implementasi struktur data dan algoritma dasar menggunakan bahasa pemrograman **Java**, mencakup materi dari pertemuan **P01** hingga **P13** (Linked List, Stack, Queue, Sorting, Tree, Traversal, dan Searching).
 
