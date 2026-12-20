@@ -220,4 +220,4 @@ Index: 2 | Banding: 4 | Tugas: 2
 ## Data diri
 - **Nama :** Alya Zulfadila (`@alyouu`)
 - **Program Studi:** Teknik Informatika, Universitas Mataram
-- **Mata Kuliah:**Algoritma dan Pemrograman**
+- **Mata Kuliah:** **Algoritma dan Pemrograman**
